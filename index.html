@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>सुशिल &amp; सुस्मिता — शुभ विवाह</title>
+  <meta name="description" content="You are warmly invited to celebrate the wedding of सुशिल &amp; सुस्मिता." />
+  <meta property="og:title" content="सुशिल &amp; सुस्मिता — शुभ विवाह" />
+  <meta property="og:description" content="You are warmly invited to celebrate the wedding of सुशिल &amp; सुस्मिता." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Yatra+One&family=Noto+Serif+Devanagari:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <audio id="bg-music" src="assets/wedding-music.mp3" loop preload="auto"></audio>
+
+  <div class="golden-petals" id="petals" aria-hidden="true"></div>
+  <div class="mandala-bg" id="mandala" aria-hidden="true"></div>
+
+  <!-- Splash / Tap to begin -->
+  <button type="button" id="splash" class="splash" aria-label="Begin the wedding invitation">
+    <p class="splash-mantra">॥ श्री गणेशाय नमः ॥</p>
+    <div class="splash-ganesh-wrap">
+      <div class="splash-aura"></div>
+      <img src="assets/ganesh.png" alt="Lord Ganesh" draggable="false" class="splash-ganesh" />
+    </div>
+    <p class="splash-names">सुशिल &amp; सुस्मिता</p>
+    <p class="splash-sub">Shubha Vivah &middot; 11 December 2026</p>
+    <p class="splash-tap">✦ Tap to begin ✦</p>
+  </button>
+
+  <button id="music-toggle" class="music-player-button" aria-label="Play background music" title="Play music">
+    <svg class="ic-play" width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <path d="M3 9v6h4l5 5V4L7 9H3Z" fill="#D4AF37" opacity=".85"></path>
+      <line x1="23" y1="9" x2="17" y2="15" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"></line>
+      <line x1="17" y1="9" x2="23" y2="15" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"></line>
+    </svg>
+    <svg class="ic-pause" width="18" height="18" viewBox="0 0 24 24" fill="none">
+      <rect x="6" y="5" width="4" height="14" rx="1" fill="#D4AF37"></rect>
+      <rect x="14" y="5" width="4" height="14" rx="1" fill="#D4AF37"></rect>
+    </svg>
+  </button>
+
+  <main class="site">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-card reveal">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">With the blessings of our families</p>
+
+            <div class="mantra">
+              <img src="assets/kalash.png" alt="" class="mantra-img" />
+              <p class="mantra-title">ॐ श्री गणेशाय नमः</p>
+              <p class="mantra-sloka">वक्रतुंड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव।</p>
+            </div>
+
+            <h1 class="couple-names">सुशिल <span class="amp">&amp;</span> सुस्मिता</h1>
+            <p class="name-roman">SUSHIL &nbsp;·&nbsp; SUSMITA</p>
+
+            <div class="date-rule">
+              <span class="line"></span>
+              <span class="date">December 11, 2026</span>
+              <span class="line"></span>
+            </div>
+
+            <div class="family">
+              <p><span class="fam-label">सुपुत्र:</span> श्री पृथीमान रहपाल तथा चन्द्रमाया रहपाल</p>
+              <p><span class="fam-label">सुपुत्री:</span> श्री शुक्रराज शंकर तथा गोपीमाया शंकर</p>
+            </div>
+
+            <p class="invitation">हाम्रो शुभ विवाहको पावन अवसरमा यहाँको गरिमामय उपस्थितिको लागि हार्दिक निमन्त्रणा।</p>
+          </div>
+
+          <div class="hero-photo">
+            <img src="assets/couple-hero.webp" alt="सुशिल र सुस्मिता, वर र वधू" />
+            <div class="photo-caption">
+              <span>शुभ विवाह</span>
+              <span>सुशिल &amp; सुस्मिता</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#D4AF37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Save the Date</p>
+        <h2 class="section-title">शुभ मुहूर्त काउन्टडाउन</h2>
+        <p class="section-sub">The Big Day Is Near</p>
+        <span class="divider"></span>
+      </div>
+
+      <div class="countdown reveal" id="countdown" aria-live="polite">
+        <div class="cd-cell" data-accent="false">
+          <span class="cd-num" data-unit="days">०</span>
+          <span class="cd-arabic" data-unit-ar="days">00</span>
+          <span class="cd-label">दिन</span>
+        </div>
+        <div class="cd-cell" data-accent="false">
+          <span class="cd-num" data-unit="hours">०</span>
+          <span class="cd-arabic" data-unit-ar="hours">00</span>
+          <span class="cd-label">घण्टा</span>
+        </div>
+        <div class="cd-cell" data-accent="false">
+          <span class="cd-num" data-unit="minutes">०</span>
+          <span class="cd-arabic" data-unit-ar="minutes">00</span>
+          <span class="cd-label">मिनेट</span>
+        </div>
+        <div class="cd-cell" data-accent="true">
+          <span class="cd-num" data-unit="seconds">०</span>
+          <span class="cd-arabic" data-unit-ar="seconds">00</span>
+          <span class="cd-label">सेकेन्ड</span>
+        </div>
+      </div>
+      <p class="countdown-done" id="countdown-done" hidden>शुभ विवाह सम्पन्न — धन्यवाद!</p>
+    </section>
+
+    <!-- Venue -->
+    <section class="venue-section">
+      <div class="venue-inner reveal">
+        <p class="eyebrow">Join Us At</p>
+        <h2 class="venue-name">SANKHAR NIWAS</h2>
+        <p class="venue-address">PALLOTAR 2, PHIDIM</p>
+
+        <figure class="venue-photo">
+          <img src="assets/venue-photo.webp" alt="Sankhar Niwas decorated with lights for the wedding" />
+        </figure>
+
+        <span class="divider"></span>
+
+        <h3 class="schedule-title">Ceremony Schedule</h3>
+        <ul class="schedule">
+          <li><span class="dot"></span><p>पाहुना आउने: २०८३/८/२४ गते</p></li>
+          <li><span class="dot"></span><p>प्रितिभोजः २०८३/८/२५ गते समयः विहान १० बजे देखि</p></li>
+          <li><span class="dot"></span><p>पाहुना विदाई: २०८३/८/२६ गते स्थान: निजि निवास</p></li>
+        </ul>
+
+        <p class="venue-address-final">Address: फिदिम-२, महानन्द चोक पल्लोटार, पाँचथर</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <img src="assets/shubha-vivah-couple.png" alt="" class="footer-emblem" />
+      <p class="footer-names">सुशिल &amp; सुस्मिता</p>
+      <span class="divider small"></span>
+      <p class="footer-text">Crafted with love for सुशिल &amp; सुस्मिता</p>
+      <p class="footer-rights">All Rights Reserved</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
